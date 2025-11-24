@@ -1,0 +1,71 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  extensions = [vector]
+}
+
+model JobAnalysis {
+  id          String   @id @default(uuid())
+  resumeId    String   @map("resume_id")
+  jdId        String   @map("jd_id")
+  jdText      String   @map("jd_text")
+  score       Int
+  strengths   Json
+  gaps        Json
+  keyInsights Json     @map("key_insights")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("job_analyses")
+}
+
+model Document {
+  id        String   @id @default(uuid())
+  type      String   // "RESUME" or "JD"
+  filename  String
+  mimetype  String
+  size      Int
+  text      String
+  createdAt DateTime @default(now()) @map("created_at")
+
+  chunks    DocumentChunk[]
+
+  @@map("documents")
+}
+
+model DocumentChunk {
+  id         String                 @id @default(uuid())
+  documentId String                 @map("document_id")
+  idx        Int
+  text       String
+  embedding  Unsupported("vector(768)")?
+
+  document   Document               @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@map("document_chunks")
+}
+
+model ChatSession {
+  id         String        @id @default(uuid())
+  analysisId String        @map("analysis_id")
+  createdAt  DateTime      @default(now()) @map("created_at")
+  messages   ChatMessage[]
+
+  @@map("chat_sessions")
+}
+
+model ChatMessage {
+  id        String      @id @default(uuid())
+  sessionId String      @map("session_id")
+  role      String      // "USER" or "AI"
+  content   String
+  createdAt DateTime    @default(now()) @map("created_at")
+
+  session   ChatSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@map("chat_messages")
+}
