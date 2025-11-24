@@ -1,0 +1,13 @@
+Job Title: Senior Full Stack Engineer
+
+Responsibilities:
+- Build scalable APIs using Node.js and TypeScript.
+- Create modern frontends with React and Next.js.
+- Work with PostgreSQL and Prisma for data access.
+- Ship features via CI/CD and monitor in production.
+
+Requirements:
+- Strong Node.js, TypeScript, React.
+- PostgreSQL and Prisma experience.
+- Docker and cloud (AWS/GCP) familiarity.
+

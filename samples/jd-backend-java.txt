@@ -1,0 +1,12 @@
+Job Title: Backend Engineer (Java)
+
+Responsibilities:
+- Design and implement REST APIs with Spring Boot.
+- Build microservices and integrate PostgreSQL.
+- Containerize services and deploy to Kubernetes.
+
+Requirements:
+- Strong Java, Spring Boot, microservices.
+- PostgreSQL, Docker, Kubernetes.
+- CI/CD and AWS experience is a plus.
+

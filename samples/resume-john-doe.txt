@@ -1,0 +1,16 @@
+John Doe
+Full Stack Engineer
+
+Summary:
+5+ years building web apps with Node.js, React and TypeScript.
+Experience designing REST APIs, integrating PostgreSQL, and deploying on AWS.
+
+Experience:
+- Built microservices in Node.js with Express and Prisma.
+- Implemented React UI with state management (Redux/Context).
+- Created CI/CD pipelines with GitHub Actions and Docker.
+
+Skills:
+Node.js, TypeScript, React, Next.js, PostgreSQL, Prisma,
+Docker, AWS, REST APIs, CI/CD
+

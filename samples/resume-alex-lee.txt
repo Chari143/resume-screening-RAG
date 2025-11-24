@@ -1,0 +1,16 @@
+Alex Lee
+Frontend Engineer
+
+Summary:
+4+ years building modern UIs with React and TypeScript.
+Experience with Next.js, performance optimization and testing.
+
+Experience:
+- Built responsive dashboards with React and hooks.
+- Implemented SSR/ISR with Next.js and API routes.
+- Wrote unit/integration tests with Jest and Testing Library.
+
+Skills:
+React, TypeScript, Next.js, CSS, Tailwind,
+Jest, Vite, REST APIs
+

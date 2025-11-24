@@ -1,0 +1,12 @@
+Job Title: Frontend Engineer (React)
+
+Responsibilities:
+- Build responsive UIs with React and TypeScript.
+- Optimize performance and accessibility.
+- Integrate APIs and manage state.
+
+Requirements:
+- React, TypeScript, Next.js.
+- CSS/Tailwind and testing (Jest).
+- Good understanding of REST APIs.
+

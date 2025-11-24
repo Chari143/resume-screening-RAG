@@ -1,0 +1,16 @@
+Jane Smith
+Backend Engineer (Java)
+
+Summary:
+6+ years building backend services in Java and Spring Boot.
+Experience with microservices, PostgreSQL, Docker and Kubernetes.
+
+Experience:
+- Designed and maintained REST APIs with Spring Boot.
+- Implemented distributed services with message queues.
+- Deployed services to Kubernetes, monitored with Prometheus/Grafana.
+
+Skills:
+Java, Spring Boot, Microservices, PostgreSQL,
+Docker, Kubernetes, CI/CD, AWS
+
